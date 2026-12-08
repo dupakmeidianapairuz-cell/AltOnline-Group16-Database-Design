@@ -1,0 +1,2 @@
+pymysql==1.2.4
+paramiko==5.1.0
